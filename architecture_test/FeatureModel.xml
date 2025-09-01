@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE vm
+SYSTEM "vm.dtd">
+<vm name="FeatureModel" root="">
+  <binaryOptions>
+    <configurationOption>
+      <name>root</name>
+      <children>
+        <options>display_time</options>
+      </children>
+      <optional>False</optional>
+    </configurationOption>
+    <configurationOption>
+      <name>display_time</name>
+      <parent>root</parent>
+      <optional>True</optional>
+      <locations>
+        <sourceRange category="necessary">
+          <path>/config.h</path>
+          <start>
+            <line>7</line>
+            <column>1</column>
+          </start>
+          <end>
+            <line>7</line>
+            <column>18</column>
+          </end>
+        </sourceRange>
+        <sourceRange category="necessary">
+          <path>/main.cpp</path>
+          <start>
+            <line>8</line>
+            <column>5</column>
+          </start>
+          <end>
+            <line>8</line>
+            <column>26</column>
+          </end>
+        </sourceRange>
+      </locations>
+    </configurationOption>
+  </binaryOptions>
+  <numericOptions/>
+</vm>
