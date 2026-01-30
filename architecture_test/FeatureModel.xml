@@ -10,6 +10,40 @@ SYSTEM "vm.dtd">
         <options>encryption</options>
       </children>
       <optional>True</optional>
+    </configurationOption>
+    <configurationOption>
+      <name>display_time</name>
+      <parent>root</parent>
+      <optional>True</optional>
+      <locations>
+        <sourceRange category="necessary">
+          <path>/config.h</path>
+          <start>
+            <line>7</line>
+            <column>13</column>
+          </start>
+          <end>
+            <line>7</line>
+            <column>25</column>
+          </end>
+        </sourceRange>
+        <sourceRange category="necessary">
+          <path>/main.cpp</path>
+          <start>
+            <line>6</line>
+            <column>6</column>
+          </start>
+          <end>
+            <line>6</line>
+            <column>18</column>
+          </end>
+        </sourceRange>
+      </locations>
+    </configurationOption>
+    <configurationOption>
+      <name>encryption</name>
+      <parent>root</parent>
+      <optional>False</optional>
       <locations>
         <sourceRange category="necessary">
           <path>/config.h</path>
@@ -34,40 +68,6 @@ SYSTEM "vm.dtd">
           </end>
         </sourceRange>
       </locations>
-    </configurationOption>
-    <configurationOption>
-      <name>display_time</name>
-      <parent>root</parent>
-      <optional>True</optional>
-      <locations>
-        <sourceRange category="necessary">
-          <path>/config.h</path>
-          <start>
-            <line>7</line>
-            <column>1</column>
-          </start>
-          <end>
-            <line>7</line>
-            <column>18</column>
-          </end>
-        </sourceRange>
-        <sourceRange category="necessary">
-          <path>/main.cpp</path>
-          <start>
-            <line>8</line>
-            <column>5</column>
-          </start>
-          <end>
-            <line>8</line>
-            <column>26</column>
-          </end>
-        </sourceRange>
-      </locations>
-    </configurationOption>
-    <configurationOption>
-      <name>encryption</name>
-      <parent>root</parent>
-      <optional>False</optional>
     </configurationOption>
   </binaryOptions>
   <numericOptions/>
