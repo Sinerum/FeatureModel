@@ -46,6 +46,15 @@
   <end><line>57</line><column>24</column></end>
   <memberOffset>Settings_::countCPUsFromOne</memberOffset>
 </sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::countCPUsFromOne</memberOffset>
+</sourceRange>
            </locations>
     </configurationOption>
     <configurationOption>
@@ -68,6 +77,15 @@
   <path>Settings.h</path>
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
+  <memberOffset>Settings_::detailedCPUTime</memberOffset>
+</sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
   <memberOffset>Settings_::detailedCPUTime</memberOffset>
 </sourceRange>
       </locations>
@@ -93,6 +111,15 @@
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::enableMouse</memberOffset>
 </sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::enableMouse</memberOffset>
+</sourceRange>
       </locations>
     </configurationOption>
     <configurationOption>
@@ -115,6 +142,15 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::hideKernelThreads</memberOffset>
+</sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::hideKernelThreads</memberOffset>
 </sourceRange>
       </locations>
     </configurationOption>
@@ -139,6 +175,15 @@
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::hideRunningInContainer</memberOffset>
 </sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::hideRunningInContainer</memberOffset>
+</sourceRange>
       </locations>
     </configurationOption>
     <configurationOption>
@@ -161,6 +206,15 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::hideUserLandThreads</memberOffset>
+</sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::hideUserLandThreads</memberOffset>
 </sourceRange>
       </locations>
     </configurationOption>
@@ -185,6 +239,15 @@
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::highlightBaseName</memberOffset>
 </sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::highlightBaseName</memberOffset>
+</sourceRange>
       </locations>
     </configurationOption>
     <configurationOption>
@@ -207,6 +270,15 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::highlightChanges</memberOffset>
+</sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::highlightChanges</memberOffset>
 </sourceRange>
       </locations>
     </configurationOption>
@@ -231,6 +303,15 @@
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::highlightDelaySecs</memberOffset>
 </sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::highlightDelaySecs</memberOffset>
+</sourceRange>
       </locations>
     </configurationOption>
     <configurationOption>
@@ -253,6 +334,15 @@
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::highlightDeletedExe</memberOffset>
 </sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::highlightDeletedExe</memberOffset>
+</sourceRange>
 </locations>
     </configurationOption>
     <configurationOption>
@@ -274,7 +364,17 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::highlightMegaBytes</memberOffset>
-</sourceRange></locations>
+</sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::highlightMegaBytes</memberOffset>
+</sourceRange>
+</locations>
     </configurationOption>
     <configurationOption>
       <name>highlightThreads</name>
@@ -295,7 +395,17 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::highlightThreads</memberOffset>
-</sourceRange></locations>
+</sourceRange>
+  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::highlightThreads</memberOffset>
+</sourceRange>
+</locations>
     </configurationOption>
     <configurationOption>
       <name>shadowDistPathPrefix</name>
@@ -316,6 +426,14 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::shadowDistPathPrefix</memberOffset>
+</sourceRange>  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::shadowDistPathPrefix</memberOffset>
 </sourceRange></locations>
     </configurationOption>
     <configurationOption>
@@ -337,6 +455,14 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::shadowOtherUsers</memberOffset>
+</sourceRange>  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::shadowOtherUsers</memberOffset>
 </sourceRange></locations>
     </configurationOption>
     <configurationOption>
@@ -358,6 +484,14 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::showCPUFrequency</memberOffset>
+</sourceRange>  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::showCPUFrequency</memberOffset>
 </sourceRange></locations>
     </configurationOption>
     <configurationOption>
@@ -379,6 +513,14 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::showCPUUsage</memberOffset>
+</sourceRange>  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::showCPUUsage</memberOffset>
 </sourceRange></locations>
     </configurationOption>
     <configurationOption>
@@ -400,6 +542,14 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::showProgramPath</memberOffset>
+</sourceRange>  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::showProgramPath</memberOffset>
 </sourceRange></locations>
     </configurationOption>
     <configurationOption>
@@ -421,6 +571,14 @@
   <start><line>57</line><column>16</column></start>
   <end><line>57</line><column>24</column></end>
 <memberOffset>Settings_::showThreadNames</memberOffset>
+</sourceRange>  <sourceRange>
+  <revisionRange>
+    <introduced>6cf739d2da5ebad7be651e5535e3f29916412237</introduced>
+  </revisionRange>
+  <path>Row.h</path>
+  <start><line>30</line><column>8</column></start>
+  <end><line>30</line><column>16</column></end>
+  <memberOffset>Settings_::showThreadNames</memberOffset>
 </sourceRange></locations>
     </configurationOption>
   </binaryOptions>
