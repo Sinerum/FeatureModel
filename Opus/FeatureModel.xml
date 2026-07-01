@@ -13,6 +13,9 @@
       <impliedOptions />
       <excludedOptions />
       <optional>False</optional>
+      <children>
+        <options>mode</options>
+      </children>
     </configurationOption>
     <configurationOption>
       <name>mode</name>
@@ -31,11 +34,11 @@
         <sourceRange>
           <path>src/opus_demo.c</path>
           <start>
-            <line>216</line>
+            <line>403</line>
             <column>18</column>
           </start>
           <end>
-            <line>216</line>
+            <line>403</line>
             <column>20</column>
           </end>
           <memberOffset>OpusEncoder::mode</memberOffset>

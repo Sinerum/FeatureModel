@@ -27,6 +27,17 @@
       <impliedOptions />
       <excludedOptions />
       <optional>False</optional>
+      <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::verbose</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>verbose</name>
@@ -75,6 +86,17 @@
         <options>no_verbose</options>
       </excludedOptions>
       <optional>False</optional>
+      <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::quiet</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>output_file</name>
@@ -91,6 +113,17 @@
         <options>quiet</options>
       </excludedOptions>
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::output_document</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>no_clobber</name>
@@ -105,6 +138,17 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::noclobber</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>server_response</name>
@@ -119,10 +163,21 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::server_response</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
-      <name>no_dns_cache</name>
-      <outputString>no_dns_cache</outputString>
+      <name>dns_cache</name>
+      <outputString>dns_cache</outputString>
       <prefix>
       </prefix>
       <postfix>
@@ -133,6 +188,17 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::dns_cache</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>no_directories</name>
@@ -163,8 +229,8 @@
       <optional>True</optional>
     </configurationOption>
     <configurationOption>
-      <name>no_http_keep_alive</name>
-      <outputString>no_http_keep_alive</outputString>
+      <name>http_keep_alive</name>
+      <outputString>http_keep_alive</outputString>
       <prefix>
       </prefix>
       <postfix>
@@ -175,10 +241,21 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::htttp_keep_alive</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
-      <name>no_cookies</name>
-      <outputString>no_cookies</outputString>
+      <name>cookies</name>
+      <outputString>cookies</outputString>
       <prefix>
       </prefix>
       <postfix>
@@ -189,6 +266,17 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::cookies</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>save_headers</name>
@@ -203,6 +291,17 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::save_headers</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>convert_links</name>
@@ -217,6 +316,17 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::convert_links</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
     <configurationOption>
       <name>strict_comments</name>
@@ -231,6 +341,92 @@
       <impliedOptions />
       <excludedOptions />
       <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::strict_comments</memberOffset>
+</sourceRange>
+        </locations>
+    </configurationOption>
+  <configurationOption>
+      <name>ipv6_only</name>
+      <outputString>ipv6_only</outputString>
+      <prefix>
+      </prefix>
+      <postfix>
+      </postfix>
+      <parent>
+      </parent>
+      <children />
+      <impliedOptions />
+      <excludedOptions />
+      <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::ipv6_only</memberOffset>
+</sourceRange>
+        </locations>
+    </configurationOption>
+    <configurationOption>
+      <name>background</name>
+      <outputString>background</outputString>
+      <prefix>
+      </prefix>
+      <postfix>
+      </postfix>
+      <parent>
+      </parent>
+      <children />
+      <impliedOptions />
+      <excludedOptions />
+      <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::background</memberOffset>
+</sourceRange>
+        </locations>
+    </configurationOption>
+    <configurationOption>
+      <name>recursive</name>
+      <outputString>recursive</outputString>
+      <prefix>
+      </prefix>
+      <postfix>
+      </postfix>
+      <parent>
+      </parent>
+      <children />
+      <impliedOptions />
+      <excludedOptions />
+      <optional>True</optional>
+            <locations>
+              <sourceRange>
+  <revisionRange>
+    <introduced>8775506f632f14404e4755dbae679dea07abf12a</introduced>
+  </revisionRange>
+  <path>main.c</path>
+  <start><line>105</line><column>16</column></start>
+  <end><line>105</line><column>18</column></end>
+  <memberOffset>options::recursive</memberOffset>
+</sourceRange>
+        </locations>
     </configurationOption>
   </binaryOptions>
   <numericOptions />

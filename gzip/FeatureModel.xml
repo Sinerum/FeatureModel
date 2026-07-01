@@ -398,6 +398,20 @@
             <column>17</column>
           </end>
         </sourceRange>
+        <sourceRange category="necessary">
+          <revisionRange>
+            <introduced>23a870d14a49803c6d2579071886c1acf497c9d1</introduced>
+          </revisionRange>
+          <path>gzip.h</path>
+          <start>
+            <line>63</line>
+            <column>12</column>
+          </start>
+          <end>
+            <line>63</line>
+            <column>17</column>
+          </end>
+        </sourceRange>
       </locations>
     </configurationOption>
   </binaryOptions>
